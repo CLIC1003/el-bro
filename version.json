@@ -1,0 +1,15 @@
+{
+  "pc": {
+    "version": "1.7.0",
+    "url": "https://github.com/CLIC1003/el-bro/releases/download/pc-1.7.0/DescargadorElBro.exe",
+    "sha256": "",
+    "notas": "Actualización automática y el programa recuerda tu configuración."
+  },
+  "apk": {
+    "version": "2.4.0",
+    "versionCode": 12,
+    "url": "https://github.com/CLIC1003/el-bro/releases/download/apk-2.4.0/DescargadorElBro-v2.4.0-debug.apk",
+    "sha256": "",
+    "notas": "Actualización automática desde la app."
+  }
+}
